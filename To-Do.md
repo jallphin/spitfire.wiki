@@ -53,7 +53,7 @@ Need to add this into RTS in order to allow linkage of operators into one centra
 
 # Proxying capability from RTS to targets
 microsocks (socks 5 implementation for proxying)
-microsocks -i 0.0.0.0 -1 -b -p 1081 -u z33on -P h3llfury &
+microsocks -i 0.0.0.0 -1 -b -p 1081 -u rts -P rtspassw0rd &
 
 tinyproxy + configuration file
 Port 1080
